@@ -1,7 +1,7 @@
 [
   {
     "appName": "تيليجرام",
-    "packageName": "org.telegram.ui.LaunchActivity",
+    "packageName": "org.telegram.messenger.web",
     "versionCode": 61669,
     "updateUrl": "https://t.me/fotball_kora",
     "title": "تم تنزيل اصدار جديد v33.3.3!",
